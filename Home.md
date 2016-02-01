@@ -37,7 +37,7 @@ contiene i tempi di schedulazione per i chron del sistema: attualmente impostati
 
 ----------
 
-core_config:
+<a name="core_config">core_config:
 
 |chiave |descrizione |value |
 |:------|:---------- |:---- |
@@ -180,35 +180,8 @@ la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 
 ------------
 
 <a name="batchgetfile">**BatchGetFile**
-
-------------
-
-<a name="batchbonificiinput">**BatchBonificiInput**
-
-------------
-
-<a name="batchbonificooutput">**BatchBonificoOutput**
-
-------------
-
-<a name="batchmanageticket">**BatchManageTicket**
-
-------------
-
-<a name="batchpostrendicontazioni">**BatchPostRendicontazioni**
-
-------------
-
-<a name="batchrendicontazioni">**BatchRendicontazioni**
-
-------------
-
-<a name="batchsddfile">**BatchSDDFile**
-
-------------
-
-Se vengono trovati i file all'interno del path indicato da 
-"path_banca_input": "/data/archive/dev/banca/input/"
+Nella tabella [core_batch](#core_batch) segnato come B1.
+Se vengono trovati i file all'interno del percorso selezionato tramite la tabella [core_config](#core_config) nel campo "_path_banca_input_": "/data/archive/dev/banca/input/"
 viene eseguita la funzione **eseguiBatch**
 
 La procedura consiste in:
@@ -216,6 +189,39 @@ La procedura consiste in:
 - Ciclare nella lista di tutti i file presenti nel percorso indicato
 - Ricavare la data corrente e confrontarla con quella presente nella tabella **batch_day**
 - Controllare il tipo di flusso
+------------
+
+<a name="batchbonificiinput">**BatchBonificiInput**
+Nella tabella [core_batch](#core_batch) segnato come B2
+
+------------
+
+<a name="batchbonificooutput">**BatchBonificoOutput**
+Nella tabella [core_batch](#core_batch) segnato come B3
+
+------------
+
+<a name="batchmanageticket">**BatchManageTicket**
+Nella tabella [core_batch](#core_batch) segnato come B7
+
+------------
+
+<a name="batchpostrendicontazioni">**BatchPostRendicontazioni**
+Nella tabella [core_batch](#core_batch) segnato come B6
+
+------------
+
+<a name="batchrendicontazioni">**BatchRendicontazioni**
+Nella tabella [core_batch](#core_batch) segnato come B5
+
+------------
+
+<a name="batchsddfile">**BatchSDDFile**
+Nella tabella [core_batch](#core_batch) segnato come B4
+
+------------
+
+
 
 
 ####BatchRendicontazioni.java
