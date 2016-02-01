@@ -189,6 +189,7 @@ La procedura consiste in:
 1. Ciclare nella lista di tutti i file presenti nel percorso indicato in _path_banca_input_
 2. Ricavare la data corrente e confrontarla con quella presente nella tabella **batch_day**
 3. Controllare il tipo di flusso
+
 ------------
 
 <a name="batchbonificiinput">**BatchBonificiInput**
