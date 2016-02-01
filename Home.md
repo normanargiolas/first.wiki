@@ -66,3 +66,19 @@ core_config:
 nella chiava 2PAY_PARAM è presente un json con i parametri di configurazione tra cui i percorsi in cui il chron controlla la presenza dei file per effettuare il batch (sopra è riportata la parte di nostro interesse). 
 
 ----------
+
+
+batch_day:
+
+|id |day |
+|:--|:-- |
+| 1 | yyyyMMdd| 
+
+
+L'ID della tabella deve sempre essere settato ad uno. La colonna **day** deve contenere la data corrente nel formato indicato. Questa tabella viene utilizzata quando il chron trova i file presenti nel percorso specificato. Viene effettuato un controllo con la data corrente e la data presente nella colonna **day** che deve coincidere.
+Nel caso in questione quando nel percorso indicato da **path_banca_input** sono presenti i due file con estensione .xml e .txt viene effettuato un controllo della data corrente e la data presente nella tabella batch_day. I file dovrebbero essere nominati come:
+    
+    current_date + name.txt
+    current_date + name.xml
+
+----------
