@@ -23,6 +23,7 @@
 Tabelle del database
 -----------------------
 
+core_batch:
 
 |id |abilitato|batchname|descrizione|isrunning|schedulazione|
 |---|--------:|--------:|----------:|--------:|------------:|
@@ -39,10 +40,11 @@ contiene i tempi di schedulazione per i chron del sistema: attualmente impostati
 ----------
 
 core_config:
-:   
+
 |chiave |descrizione |value |
 |:------|:---------- |:---- |
 |2PAY_PARAM| parametri2pay| value ([json value](#jsonvalue))| 
+
 
 #### <i class="icon-refresh"></i> jsonvalue
 
