@@ -21,7 +21,7 @@
 Tabelle del database
 -----------------------
 
-core_batch:
+<a name="core_batch"></a>core_batch:
 
 |id |abilitato|batchname|descrizione|isrunning|schedulazione|
 |---|--------:|--------:|----------:|--------:|------------:|
@@ -158,7 +158,7 @@ Java File
 
 ###PayStartUp
 
-La classe PayStartUp lancia all'avvio del server il metodo **loadScheduler** che crea un _TimerService2Pay_ per ogni tipo di batch presente nella tabella core_batch(#core_batch)
+La classe PayStartUp lancia all'avvio del server il metodo **loadScheduler** che crea un _TimerService2Pay_ per ogni tipo di batch presente nella tabella [core_batch](#core_batch)
 
 ###TimerService2Pay
 
