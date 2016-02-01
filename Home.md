@@ -146,7 +146,7 @@ Java File
  * [TimerService2Pay.java](#timerservice2pay)
    * timeout
 
-* ####Batch
+* [####Batch](#batch)
  * BatchGetFile.java
  * BatchBonificiInput.java
  * BatchBonificoOutput.java
@@ -162,9 +162,11 @@ La classe PayStartUp lancia all'avvio del server il metodo **loadScheduler** che
 
 <a name="timerservice2pay">**TimerService2Pay**
 
-La classe TimerService2Pay tramite il metodo _timeout_ eseguito ogni 30 secondi, tramite _timer.getInfo()_ ottiene le informazioni del batch da eseguire.
+La classe TimerService2Pay nel metodo _timeout_ eseguito ogni 30 secondi, tramite _timer.getInfo()_ ottiene le informazioni del batch da eseguire. Se le condizioni consentono l'esecuzioni del batch viene chiamato il metodo _batch.isSomethingToDo()_.
 
+--------
 
+<a name="batch">**Batch**
 
  * *isSomethingToDo*
  * *eseguiBatch*
