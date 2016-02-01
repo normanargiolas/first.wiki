@@ -141,7 +141,7 @@ Java File
 -----------------------
 
 * ####Startup
- * [PayStartUp.java](#payptartup)
+ * [PayStartUp.java](#paystartup)
    * loadScheduler
  * [TimerService2Pay.java](#timerservice2pay)
    * timeout
@@ -156,7 +156,7 @@ Java File
  * BatchSDDFile.java
 
 
-**PayStartUp**(#paystartup)
+**PayStartUp**
 
 
 **TimerService2Pay**(#timerservice2pay)
