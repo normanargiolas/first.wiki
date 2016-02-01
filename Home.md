@@ -179,7 +179,8 @@ la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 
 
 ------------
 
-<a name="batchgetfile">###BatchGetFile
+####<a name="batchgetfile">BatchGetFile
+
 
 Nella tabella [core_batch](#core_batch) il batch è segnato come B1.
 La procedura esecuzione del batch prevede:
