@@ -140,7 +140,16 @@ core_acc_balance
 Java File
 -----------------------
 
-####BatchGetFile.java
+* ####Startup
+
+* ####Batch
+ * BatchGetFile.java
+ * BatchBonificiInput
+ * BatchBonificoOutput
+ * BatchManageTicket
+ * BatchPostRendicontazioni.java
+ * BatchRendicontazioni
+ * BatchSDDFile
 
  * *isSomethingToDo*
  * *eseguiBatch*
