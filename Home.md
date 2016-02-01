@@ -11,3 +11,14 @@
  * **core_batch_detail**
  * **batch_daily**
  * **core_acc_balance**
+
+
+####<i class="icon-file"></i>[File java](#file-java):
+* **BatchGetFile.java**
+* **BatchRendicontazioni.java**
+* **RendicontazioniFileManager.java**
+
+
+core_config:
+|chiave |descrizione |value |
+|:------|:---------- |:---- |
