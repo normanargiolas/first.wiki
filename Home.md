@@ -156,6 +156,7 @@ Java File
  * BatchSDDFile.java
 
 
+
 <a name="paystartup">**PayStartUp**
 
 La classe PayStartUp lancia all'avvio del server il metodo **loadScheduler** che crea un oggetto _TimerService2Pay_ per ogni tipo di batch presente nella tabella [core_batch](#core_batch) il quale verrà eseguito ogni 30 secondi tramite il metodo _timeout_.
@@ -176,8 +177,9 @@ Attualmente i tipi di batch sono 7, tutti implementano l'interfaccia _IGestoreBa
 
 la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 secondi.
 
+------------
 
-<a name="batchgetfile">*BatchGetFile*
+<a name="batchgetfile">**BatchGetFile**
 
 
 Se vengono trovati i file all'interno del path indicato da 
