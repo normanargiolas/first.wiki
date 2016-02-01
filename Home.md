@@ -156,7 +156,7 @@ Java File
  * BatchSDDFile.java
 
 
-**PayStartUp**(#payptartup)
+**PayStartUp**(#paystartup)
 
 
 **TimerService2Pay**(#timerservice2pay)
