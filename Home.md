@@ -138,3 +138,23 @@ core_acc_balance
 > **Note:** L'account con idaccount=7 deve avere lo stesso saldo riportato nel file batch txt nella riga 2 colonna 92 alla 99.
 
 ----------
+
+File java
+-----------------------
+
+####BatchGetFile.java
+
+il chron esegue la funzione **isSomethingToDo**
+Se vengono trovati i file all'interno del path indicato da 
+"path_banca_input": "/data/archive/dev/banca/input/"
+viene eseguita la funzione **eseguiBatch**
+
+La procedura consiste in:
+
+- Ciclare nella lista di tutti i file presenti nel percorso indicato
+- Ricavare la data corrente e confrontarla con quella presente nella tabella **batch_day**
+- Controllare il tipo di flusso
+
+
+####BatchRendicontazioni.java
+####RendicontazioniFileManager.java
