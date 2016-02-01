@@ -82,3 +82,60 @@ Nel caso in questione quando nel percorso indicato da **path_banca_input** sono 
     current_date + name.xml
 
 ----------
+
+
+core_bank_file:
+:   
+|id |userinsert |namefile |tipo_flusso |status |
+|:--|:--------- |:------- |:---------- |:----- |
+
+vengono riportate solo le colonne di interesse.
+
+Contiene le informazioni sul tipo, nome del file e lo status corrente del batch.
+
+----------
+
+ref_batch_status:
+:   
+|id|status|description|is_error|sequence|created_on|
+|:-|:---- |:--------- |:------ |:------ |:-------- |
+|1  |LOADED	   |Batch files loaded|FALSE|1|2015-07-27 14:04:28.469356|
+|2  |PARSING   |Parsing and processing batch files|FALSE|1|2015-07-27 14:04:28.469356|
+|3  |DONE      |Final Processing|FALSE|1|2015-07-27 14:04:28.469356|
+|5  |VERIFY    |Pending Verification|FALSE|1|2015-07-27 14:04:28.469356|
+|7  |TRANSFER  |Transfer from batch table to core tables|FALSE|1|2015-07-27 14:04:28.469356|
+|100|ERRPREBAL|Failed pre-batch balance check|FALSE|1|2015-07-27 14:04:28.469356|
+|101|ERRPOSBAL |Failed post-batch balance check|FALSE|1|2015-07-27 14:04:28.469356|
+
+
+Contiene le informazioni sul tipo di status che il batch può assumere.
+
+----------
+
+batch_incoming:
+:   
+|id|iban|importomovimento|json|
+|:-|:---|:-------------- |:-- |
+
+vengono riportate solo le colonne di interesse.
+
+Contiene le informazioni del withdraw (bonifico) come l'importo, l'iban e un json contenente informazioni generali riferite al bonifico.
+
+----------
+
+core_batchdetail:
+:   
+|id|currentdescription|datafine|datainizio|dataultimoaggiornamento|idbatch|
+|:-|:---|:-------------- |:-- |
+
+
+Contiene dettagli riferiti al batch (da approfondire meglio).
+
+----------
+
+core_acc_balance
+:   
+
+> **Note:** L'account con idaccount=7 deve avere lo stesso saldo riportato nel file batch txt nella riga 2 colonna 92 alla 99.
+
+----------
