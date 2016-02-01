@@ -143,6 +143,8 @@ Java File
 ####BatchGetFile.java
 
  * *isSomethingToDo*
+ * *eseguiBatch*
+ * *endBatch*
 
 il chron esegue la funzione **isSomethingToDo**
 Se vengono trovati i file all'interno del path indicato da 
