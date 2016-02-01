@@ -159,7 +159,7 @@ Java File
 ###PayStartUp
 
 
-###TimerService2Pay(#timerservice2pay)
+###TimerService2Pay[#timerservice2pay]
 
 
  * *isSomethingToDo*
