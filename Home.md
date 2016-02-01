@@ -146,8 +146,8 @@ Java File
  * [TimerService2Pay.java](#timerservice2pay)
    * timeout
 
-* [####Batch](#batch)
- * BatchGetFile.java
+* Batch
+ * [BatchGetFile.java](#batchgetfile)
  * BatchBonificiInput.java
  * BatchBonificoOutput.java
  * BatchManageTicket.java
@@ -166,15 +166,20 @@ La classe TimerService2Pay nel metodo _timeout_ eseguito ogni 30 secondi, tramit
 
 --------
 
-<a name="batch">**Batch**
+**Batch**
+Attualmente i tipi di batch sono 7, tutti implementano l'interfaccia _IGestoreBatch_ con le seguenti procedure:
+ * isSomethingToDo
+ * eseguiBatch
+ * endBatch
+ * getBatch
+ * startBatch
 
- * *isSomethingToDo*
- * *eseguiBatch*
- * *endBatch*
- * *getBatch
- * *startBatch
+la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 secondi.
 
-il chron esegue la funzione **isSomethingToDo**
+
+<a name="batchgetfile">*BatchGetFile*
+
+
 Se vengono trovati i file all'interno del path indicato da 
 "path_banca_input": "/data/archive/dev/banca/input/"
 viene eseguita la funzione **eseguiBatch**
