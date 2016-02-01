@@ -13,12 +13,10 @@
  * **core_acc_balance**
 
 
-####<i class="icon-file"></i>[File java](#file-java):
+####<i class="icon-file"></i>[File java](#files-java):
 * **BatchGetFile.java**
 * **BatchRendicontazioni.java**
 * **RendicontazioniFileManager.java**
-
-
 
 Tabelle del database
 -----------------------
@@ -139,7 +137,7 @@ core_acc_balance
 
 ----------
 
-File java
+Files java
 -----------------------
 
 ####BatchGetFile.java
