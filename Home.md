@@ -156,11 +156,14 @@ Java File
  * BatchSDDFile.java
 
 
-###PayStartUp
+<a name="paystartup">**PayStartUp**
 
-La classe PayStartUp lancia all'avvio del server il metodo **loadScheduler** che crea un _TimerService2Pay_ per ogni tipo di batch presente nella tabella [core_batch](#core_batch)
+La classe PayStartUp lancia all'avvio del server il metodo **loadScheduler** che crea un oggetto _TimerService2Pay_ per ogni tipo di batch presente nella tabella [core_batch](#core_batch) il quale verrà eseguito ogni 30 secondi tramite il metodo _timeout_.
 
-###TimerService2Pay
+<a name="timerservice2pay">**TimerService2Pay**
+
+La classe TimerService2Pay tramite il metodo _timeout_ eseguito ogni 30 secondi, tramite _timer.getInfo()_ ottiene le informazioni del batch da eseguire.
+
 
 
  * *isSomethingToDo*
