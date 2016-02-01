@@ -122,7 +122,7 @@ Contiene le informazioni del withdraw (bonifico) come l'importo, l'iban e un jso
 
 core_batchdetail:
 
-|id |currentdescription|datafine|datainizio|dataultimoaggiornamento|idbatch|
+|id|currentdescription|datafine|datainizio|dataultimoaggiornamento|idbatch|
 |:--|:--|:--|:--|:--|:--|
 
 
