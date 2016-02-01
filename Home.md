@@ -13,7 +13,7 @@
  * **core_acc_balance**
 
 
-####<i class="icon-file"></i>[File java][]:
+####<i class="icon-file"></i>[File java](#java-file):
 * **BatchGetFile.java**
 * **BatchRendicontazioni.java**
 * **RendicontazioniFileManager.java**
@@ -137,7 +137,7 @@ core_acc_balance
 
 ----------
 
-File java
+Java File
 -----------------------
 
 ####BatchGetFile.java
