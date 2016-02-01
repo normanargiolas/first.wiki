@@ -180,12 +180,32 @@ la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 
 ------------
 
 <a name="batchgetfile">**BatchGetFile**
+
+------------
+
 <a name="batchbonificiinput">**BatchBonificiInput**
+
+------------
+
 <a name="batchbonificooutput">**BatchBonificoOutput**
+
+------------
+
 <a name="batchmanageticket">**BatchManageTicket**
+
+------------
+
 <a name="batchpostrendicontazioni">**BatchPostRendicontazioni**
+
+------------
+
 <a name="batchrendicontazioni">**BatchRendicontazioni**
+
+------------
+
 <a name="batchsddfile">**BatchSDDFile**
+
+------------
 
 Se vengono trovati i file all'interno del path indicato da 
 "path_banca_input": "/data/archive/dev/banca/input/"
