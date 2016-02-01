@@ -180,17 +180,14 @@ la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 
 ------------
 
 <a name="batchgetfile">**BatchGetFile**
-Nella tabella [core_batch](#core_batch) segnato come B1.
-Il percorso di riferimento è memorizzato nella tabella [core_config](#core_config) nel campo "_pay: pathParam: path_banca_input_": "/data/archive/dev/banca/input/".
-Se vengono trovati dei file all'interno del percorso di riferimento viene eseguita la funzione **eseguiBatch**.
+Nella tabella [core_batch](#core_batch) il batch è segnato come B1.
+La procedura esecuzione del batch prevede:
 
-La procedura consiste in:
-
-1. Ciclare tra tutti i file presenti nel percorso indicato da _path_banca_input_
-
-2. Ricavare la data corrente e confrontarla con quella presente nella tabella [batch_day](#batch_day)
-
-3. Controllare il tipo di flusso
+1. Il percorso di riferimento è memorizzato nella tabella [core_config](#core_config) nel campo "_pay: pathParam: path_banca_input_": "/data/archive/dev/banca/input/".
+2. Se vengono trovati dei file all'interno del percorso di riferimento viene eseguita la funzione **eseguiBatch** ciclando per ogni file trovato.
+3. Ricavare la data corrente e confrontarla con quella presente nella tabella [batch_day](#batch_day).
+4. Controllare il tipo di flusso.
+5. Alla fine del processo viene eseguita la procedura _endBatch_ che aggiorna le tabelle coinvolte.
 
 ------------
 
