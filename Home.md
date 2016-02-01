@@ -96,8 +96,8 @@ Contiene le informazioni sul tipo, nome del file e lo status corrente del batch.
 
 ref_batch_status:
 
-|id|status|description|is_error|sequence|created_on|
-|:-|:---- |:--------- |:------ |:------ |:-------- |
+|id |status|description|is_error|sequence|created_on|
+|:--|:---- |:--------- |:------ |:------ |:-------- |
 |1  |LOADED	   |Batch files loaded|FALSE|1|2015-07-27 14:04:28.469356|
 |2  |PARSING   |Parsing and processing batch files|FALSE|1|2015-07-27 14:04:28.469356|
 |3  |DONE      |Final Processing|FALSE|1|2015-07-27 14:04:28.469356|
@@ -113,8 +113,8 @@ Contiene le informazioni sul tipo di status che il batch può assumere.
 
 batch_incoming:
 
-|id|iban|importomovimento|json|
-|:-|:---|:-------------- |:-- |
+|id |iban|importomovimento|json|
+|:--|:---|:-------------- |:-- |
 
 vengono riportate solo le colonne di interesse.
 
@@ -124,8 +124,8 @@ Contiene le informazioni del withdraw (bonifico) come l'importo, l'iban e un jso
 
 core_batchdetail:
 
-|id|currentdescription|datafine|datainizio|dataultimoaggiornamento|idbatch|
-|:-|:---|:-------------- |:-- |
+|id |currentdescription|datafine|datainizio|dataultimoaggiornamento|idbatch|
+|:--|:---|:-------------- |:-- |
 
 
 Contiene dettagli riferiti al batch (da approfondire meglio).
