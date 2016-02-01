@@ -33,3 +33,34 @@ Tabelle del database
 | 5 | TRUE| B5| Daily File   	| FALSE    |0/30 |
 | 6 | TRUE| B6| Post Rendicont. | FALSE    |0/30 |
 | 7 | TRUE| B7| Manage Ticket   | FALSE    |0/30 |
+
+contiene i tempi di schedulazione per i chron del sistema: attualmente impostati in 30 secondi. 
+
+----------
+
+core_config:
+:   
+|chiave |descrizione |value |
+|:------|:---------- |:---- |
+|2PAY_PARAM| parametri2pay| value ([json value](#jsonvalue))| 
+
+#### <i class="icon-refresh"></i> jsonvalue
+
+{
+...
+
+	"pay": {
+		"pathParam": {
+			"path_banca_sdd": "/data/archive/dev/extract/",
+		    "path_banca_bonifici_output": "/data/archive/dev/extract/",
+	        "path_banca_bonifici_input": "/data/archive/dev/extract/",
+		    "path_banca_daily_input": "/data/archive/dev/extract/",
+		    "path_banca_input": "/data/archive/dev/banca/input/"
+		}
+	}
+...
+}
+
+nella chiava 2PAY_PARAM è presente un json con i parametri di configurazione tra cui i percorsi in cui il chron controlla la presenza dei file per effettuare il batch (sopra è riportata la parte di nostro interesse). 
+
+----------
