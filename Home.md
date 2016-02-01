@@ -185,8 +185,11 @@ Il percorso di riferimento è memorizzato nella tabella [core_config](#core_conf
 Se vengono trovati dei file all'interno del percorso di riferimento viene eseguita la funzione **eseguiBatch**.
 
 La procedura consiste in:
+
 1. Ciclare tra tutti i file presenti nel percorso indicato da _path_banca_input_
+
 2. Ricavare la data corrente e confrontarla con quella presente nella tabella [batch_day](#batch_day)
+
 3. Controllare il tipo di flusso
 
 ------------
