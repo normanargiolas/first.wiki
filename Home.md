@@ -142,6 +142,8 @@ Java File
 
 ####BatchGetFile.java
 
+ * *isSomethingToDo*
+
 il chron esegue la funzione **isSomethingToDo**
 Se vengono trovati i file all'interno del path indicato da 
 "path_banca_input": "/data/archive/dev/banca/input/"
