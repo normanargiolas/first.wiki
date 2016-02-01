@@ -83,9 +83,8 @@ Nel caso in questione quando nel percorso indicato da **path_banca_input** sono 
 
 ----------
 
-
 core_bank_file:
-:   
+
 |id |userinsert |namefile |tipo_flusso |status |
 |:--|:--------- |:------- |:---------- |:----- |
 
@@ -96,7 +95,7 @@ Contiene le informazioni sul tipo, nome del file e lo status corrente del batch.
 ----------
 
 ref_batch_status:
-:   
+
 |id|status|description|is_error|sequence|created_on|
 |:-|:---- |:--------- |:------ |:------ |:-------- |
 |1  |LOADED	   |Batch files loaded|FALSE|1|2015-07-27 14:04:28.469356|
@@ -113,7 +112,7 @@ Contiene le informazioni sul tipo di status che il batch può assumere.
 ----------
 
 batch_incoming:
-:   
+
 |id|iban|importomovimento|json|
 |:-|:---|:-------------- |:-- |
 
@@ -124,7 +123,7 @@ Contiene le informazioni del withdraw (bonifico) come l'importo, l'iban e un jso
 ----------
 
 core_batchdetail:
-:   
+
 |id|currentdescription|datafine|datainizio|dataultimoaggiornamento|idbatch|
 |:-|:---|:-------------- |:-- |
 
@@ -134,7 +133,7 @@ Contiene dettagli riferiti al batch (da approfondire meglio).
 ----------
 
 core_acc_balance
-:   
+
 
 > **Note:** L'account con idaccount=7 deve avere lo stesso saldo riportato nel file batch txt nella riga 2 colonna 92 alla 99.
 
