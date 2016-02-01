@@ -141,23 +141,25 @@ Java File
 -----------------------
 
 * ####Startup
- * PayStartUp
+ * PayStartUp.java
    * loadScheduler
- * TimerService2Pay
+ * TimerService2Pay.java
    * timeout
 
 * ####Batch
  * BatchGetFile.java
- * BatchBonificiInput
- * BatchBonificoOutput
- * BatchManageTicket
+ * BatchBonificiInput.java
+ * BatchBonificoOutput.java
+ * BatchManageTicket.java
  * BatchPostRendicontazioni.java
- * BatchRendicontazioni
- * BatchSDDFile
+ * BatchRendicontazioni.java
+ * BatchSDDFile.java
 
  * *isSomethingToDo*
  * *eseguiBatch*
  * *endBatch*
+ * *getBatch
+ * *startBatch
 
 il chron esegue la funzione **isSomethingToDo**
 Se vengono trovati i file all'interno del path indicato da 
