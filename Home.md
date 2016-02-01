@@ -140,22 +140,22 @@ core_acc_balance
 Java File
 -----------------------
 
-* ####Startup
+* ###Startup
  * [PayStartUp.java](#paystartup)
    * loadScheduler
  * [TimerService2Pay.java](#timerservice2pay)
    * timeout
 
-* Batch
+* ###Batch
  * [BatchGetFile.java](#batchgetfile)
- * BatchBonificiInput.java
- * BatchBonificoOutput.java
- * BatchManageTicket.java
- * BatchPostRendicontazioni.java
- * BatchRendicontazioni.java
- * BatchSDDFile.java
+ * [BatchBonificiInput.java](#batchbonificiinput)
+ * [BatchBonificoOutput.java](#batchbonificooutput)
+ * [BatchManageTicket.java](#batchmanageticket)
+ * [BatchPostRendicontazioni.java](#batchpostrendicontazioni)
+ * [BatchRendicontazioni.java](#batchrendicontazioni)
+ * [BatchSDDFile.java](#batchsddfile)
 
-
+-------------
 
 <a name="paystartup">**PayStartUp**
 
@@ -180,7 +180,12 @@ la funzione **isSomethingToDo** del corrispondente batch viene eseguita ogni 30 
 ------------
 
 <a name="batchgetfile">**BatchGetFile**
-
+<a name="batchbonificiinput">**BatchBonificiInput**
+<a name="batchbonificooutput">**BatchBonificoOutput**
+<a name="batchmanageticket">**BatchManageTicket**
+<a name="batchpostrendicontazioni">**BatchPostRendicontazioni**
+<a name="batchrendicontazioni">**BatchRendicontazioni**
+<a name="batchsddfile">**BatchSDDFile**
 
 Se vengono trovati i file all'interno del path indicato da 
 "path_banca_input": "/data/archive/dev/banca/input/"
